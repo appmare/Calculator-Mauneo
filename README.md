@@ -33,7 +33,7 @@ The phone and desktop heads are still there: `src/Calculator` targets `net11.0-a
    `net11.0` target added (built as a library, so the web host can reference it).
 3. **`src/Calculator/MauiProgram.cs`** — `CreateMauiApp` takes an optional `Action<MauiAppBuilder>` so a host
    can add its own setup. The phone heads call it with no argument, as before.
-4. **`src/Calculator.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one
+4. **`src/Calculator.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and one
    line in `Program.cs`:
 
    ```csharp
