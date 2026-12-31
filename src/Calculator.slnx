@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Calculator.Browser/Calculator.Browser.csproj" />
   <Project Path="Calculator.Web/Calculator.Web.csproj" />
+  <Project Path="Calculator/Calculator.csproj" />
 </Solution>
